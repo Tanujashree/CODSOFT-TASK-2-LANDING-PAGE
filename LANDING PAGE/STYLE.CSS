@@ -1,0 +1,152 @@
+/* GENERAL STYLING */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    background: #000; 
+    color: #e0f7fa; 
+}
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #004d40, #00695c); 
+    padding: 10px 30px; 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    border-radius: 0 0 10px 10px;
+}
+
+.navbar .logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.navbar ul li a {
+    color: #e0f7fa;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+
+/* BUTTONS */
+.btn, .btn-link {
+    display: inline-block;
+    padding: 10px 25px;
+    margin-top: 15px;
+    background: linear-gradient(45deg, #26a69a, #004d40); 
+    color: #e0f7fa;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.btn:hover, .btn-link:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    background: linear-gradient(45deg, #004d40, #26a69a);
+}
+
+/* WELCOME SECTION */
+#welcome {
+    background: linear-gradient(135deg, #004d40, #00251a); 
+    color: #e0f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 120px 20px;
+    border-radius: 10px;
+    margin: 20px;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.4);
+}
+
+#welcome h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+#welcome p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+/* SECTIONS */
+section:nth-child(even) {
+    background: #000; 
+    color: #b2dfdb; 
+}
+
+section:nth-child(odd):not(#welcome) {
+    background: #004d40; 
+    color: #e0f7fa;
+}
+
+section {
+    padding: 80px 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 12px 30px rgba(0,0,0,0.5);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* LISTS */
+ul {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* LINKS */
+a {
+    color: #80cbc4;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #b2dfdb;
+}
+
+/* FOOTER */
+footer {
+    background: linear-gradient(90deg, #004d40, #00695c);
+    color: #e0f7fa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
